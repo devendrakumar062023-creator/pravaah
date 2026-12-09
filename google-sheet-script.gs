@@ -39,7 +39,7 @@ function doPost(e) {
         `• Date: ${data.bookingDate}\n` +
         `• Time Slot: ${data.timeSlot}\n\n` +
         `Our Pune team will contact you shortly on ${data.phone}.\n` +
-        `For urgent help, call/WhatsApp +91 99755 62341.\n`;
+        `For urgent help, call/WhatsApp +91 72760 03674.\n`;
       MailApp.sendEmail(data.email, userSubject, userBody);
     }
 

@@ -262,9 +262,27 @@ a { text-decoration: none; color: inherit; }
 }
 .service-flyer-card img {
   width: 100%;
-  height: 100%;
+  height: 320px;
   object-fit: contain;
   background: #ffffff;
+}
+.flyer-process {
+  padding: 14px 16px;
+  background: #ffffff;
+  border-top: 1px solid #dbeafe;
+  text-align: center;
+}
+.flyer-process strong {
+  display: block;
+  color: var(--navy);
+  font-size: 0.95rem;
+  margin-bottom: 4px;
+}
+.flyer-process span {
+  display: block;
+  color: var(--muted);
+  font-size: 0.82rem;
+  line-height: 1.45;
 }
 @media (max-width: 900px) {
   .service-flyers-grid { grid-template-columns: 1fr; }
@@ -435,12 +453,13 @@ a { text-decoration: none; color: inherit; }
 }
 .p-card {
   position: relative;
-  background: #0d1620;
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: #111d2b;
+  border: 1.5px solid rgba(56, 189, 248, 0.35);
   border-radius: 18px;
   padding: 32px 26px;
   display: flex;
   flex-direction: column;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.25);
   transition: transform 0.25s ease, border-color 0.25s ease;
 }
 .p-card:hover { transform: translateY(-4px); }
@@ -514,6 +533,23 @@ a { text-decoration: none; color: inherit; }
 }
 .review-author strong { display: block; color: #fff; font-size: 0.98rem; }
 .review-author span { font-size: 0.82rem; color: #10b981; font-weight: 600; }
+.review-slide { display: none; }
+.review-slide.active { display: grid; animation: fadeSlide 0.5s ease; }
+.review-dots {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 28px;
+}
+.review-dots .dot {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(255, 255, 255, 0.25);
+  cursor: pointer;
+}
+.review-dots .dot.active { background: #10b981; transform: scale(1.2); }
 
 .price-tag {
   font-size: 1.75rem;
@@ -631,6 +667,30 @@ a { text-decoration: none; color: inherit; }
   opacity: 1;
   transform: perspective(900px) rotateX(0deg) translateY(0);
 }
+.solar-amc-box {
+  margin-top: 28px;
+  background: linear-gradient(135deg, #0d6e7a 0%, #0a3a5e 60%, #071f3d 100%);
+  border: 2px solid #7dd3fc;
+  border-radius: 16px;
+  padding: 22px 26px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  box-shadow: 0 16px 36px rgba(10, 25, 47, 0.14);
+}
+.solar-amc-thumb {
+  width: 140px;
+  height: 104px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 2px solid rgba(255, 255, 255, 0.35);
+  flex-shrink: 0;
+}
+.solar-amc-text { flex: 1; min-width: 240px; }
+.solar-amc-box strong { color: #ffffff; font-size: 1.12rem; display: block; margin-bottom: 4px; }
+.solar-amc-box p { color: #e2e8f0; font-size: 0.92rem; max-width: 720px; }
 .process-step h3 { color: var(--navy); margin-bottom: 6px; font-size: 1.1rem; }
 .process-step p { color: var(--muted); font-size: 0.92rem; }
 
@@ -690,11 +750,17 @@ a { text-decoration: none; color: inherit; }
 
 /* Before & After Balance */
 #before-after .booking-grid {
-  align-items: center;
+  grid-template-columns: 1fr;
+  gap: 28px;
 }
 #before-after .before-after-gallery {
   display: grid;
-  gap: 16px;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+#before-after .before-after-gallery .flyer-card img {
+  height: 240px;
+  object-fit: cover;
 }
 
 /* Split Booking Card */
@@ -1039,7 +1105,7 @@ a { text-decoration: none; color: inherit; }
 }
 
 @media (max-width: 900px) {
-  .hero-grid, .trust-grid, .cards-grid, .pricing-grid, .process-grid, .areas-grid, .booking-grid, .booking-split-card, .form-row, .faq-list, .footer-grid {
+  .hero-grid, .trust-grid, .cards-grid, .pricing-grid, .process-grid, .areas-grid, .booking-grid, .booking-split-card, .form-row, .faq-list, .footer-grid, #before-after .before-after-gallery {
     grid-template-columns: 1fr;
   }
   .nav {

@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=7" />
+  <link rel="stylesheet" href="styles.css?v=9" />
 </head>
 <body>
   <!-- Top Announcement Bar -->
@@ -138,12 +138,24 @@
         <div class="service-flyers-grid">
           <div class="service-flyer-card">
             <img src="assets/flyer-main.jpg" alt="Pravaah Care Water Tank Cleaning Flyer" />
+            <div class="flyer-process">
+              <strong>Water Tank 6-Stage Process</strong>
+              <span>1. Dewatering &rarr; 2. Sludge Removal &rarr; 3. High-Pressure Wash &rarr; 4. Vacuuming &rarr; 5. Anti-Bacterial Spray &rarr; 6. UV Radiation</span>
+            </div>
           </div>
           <div class="service-flyer-card">
             <img src="assets/flyer-solar-pool.jpg" alt="Pravaah Care Solar Panel and Pool Cleaning Flyer" />
+            <div class="flyer-process">
+              <strong>Solar Panel 4-Stage Process</strong>
+              <span>1. Dry Dusting &rarr; 2. Soft-Brush Foam Wash &rarr; 3. Purified Water Rinse &rarr; 4. Streak-Free Wipe</span>
+            </div>
           </div>
           <div class="service-flyer-card">
             <img src="assets/flyer-services.jpg" alt="Pravaah Care Professional Cleaning Services Flyer" />
+            <div class="flyer-process">
+              <strong>Homes, Societies &amp; Commercial</strong>
+              <span>Trained &amp; Verified Technicians &bull; Insurance Covered &bull; Confined Space Certified</span>
+            </div>
           </div>
         </div>
 
@@ -265,34 +277,102 @@
           <p>See what homeowners and housing society committees say about Pravaah Care.</p>
         </div>
 
-        <div class="pricing-grid">
-          <article class="p-card">
-            <span class="p-tier">&#9733;&#9733;&#9733;&#9733;&#9733; &bull; WAKAD, PUNE</span>
-            <p class="p-sub">"Our 2,000L overhead tank had thick algae. Their team drained, pressure-washed, and UV-sanitized it in under an hour with zero mess."</p>
-            <div class="review-author">
-              <strong>Rajesh Kulkarni</strong>
-              <span>Homeowner &bull; Residential Tank</span>
-            </div>
-          </article>
+        <div class="reviews-carousel" id="reviewsCarousel">
+          <div class="pricing-grid review-slide active">
+            <article class="p-card">
+              <span class="p-tier">&#9733;&#9733;&#9733;&#9733;&#9733; &bull; WAKAD, PUNE</span>
+              <p class="p-sub">"Our 2,000L overhead tank had thick algae. Their team drained, pressure-washed, and UV-sanitized it in under an hour with zero mess."</p>
+              <div class="review-author">
+                <strong>Rajesh Kulkarni</strong>
+                <span>Homeowner &bull; Residential Tank</span>
+              </div>
+            </article>
 
-          <article class="p-card p-card-popular">
-            <div class="p-badge">VERIFIED SOCIETY</div>
-            <span class="p-tier">&#9733;&#9733;&#9733;&#9733;&#9733; &bull; BANER, PUNE</span>
-            <p class="p-sub">"We signed up for the Society AMC for our 4 buildings. Very punctual, proper safety harnesses for underground sumps, and they shared before/after photos."</p>
-            <div class="review-author">
-              <strong>Sneha Deshmukh</strong>
-              <span>Society Secretary &bull; Society AMC</span>
-            </div>
-          </article>
+            <article class="p-card p-card-popular">
+              <div class="p-badge">VERIFIED SOCIETY</div>
+              <span class="p-tier">&#9733;&#9733;&#9733;&#9733;&#9733; &bull; BANER, PUNE</span>
+              <p class="p-sub">"We signed up for the Society AMC for our 4 buildings. Very punctual, proper safety harnesses for underground sumps, and they shared before/after photos."</p>
+              <div class="review-author">
+                <strong>Sneha Deshmukh</strong>
+                <span>Society Secretary &bull; Society AMC</span>
+              </div>
+            </article>
 
-          <article class="p-card">
-            <span class="p-tier">&#9733;&#9733;&#9733;&#9733;&#9733; &bull; KOTHRUD, PUNE</span>
-            <p class="p-sub">"Professional and polite technicians. They used food-grade spray and UV-C light—no chemical smell in our drinking water at all."</p>
-            <div class="review-author">
-              <strong>Amitabh Joshi</strong>
-              <span>Villa Owner &bull; Sump + Overhead</span>
-            </div>
-          </article>
+            <article class="p-card">
+              <span class="p-tier">&#9733;&#9733;&#9733;&#9733;&#9733; &bull; KOTHRUD, PUNE</span>
+              <p class="p-sub">"Professional and polite technicians. They used food-grade spray and UV-C light—no chemical smell in our drinking water at all."</p>
+              <div class="review-author">
+                <strong>Amitabh Joshi</strong>
+                <span>Villa Owner &bull; Sump + Overhead</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="pricing-grid review-slide">
+            <article class="p-card">
+              <span class="p-tier">&#9733;&#9733;&#9733;&#9733;&#9733; &bull; HINJEWADI, PUNE</span>
+              <p class="p-sub">"Our 10kW rooftop solar panels were covered in construction dust. After their morning soft-brush &amp; low-TDS wash, our daily kWh output jumped by 20%!"</p>
+              <div class="review-author">
+                <strong>Vikramaditya Patil</strong>
+                <span>Homeowner &bull; Solar Panel Cleaning</span>
+              </div>
+            </article>
+
+            <article class="p-card p-card-popular">
+              <div class="p-badge">SOLAR AMC</div>
+              <span class="p-tier">&#9733;&#9733;&#9733;&#9733;&#9733; &bull; PIMPLE SAUDAGAR</span>
+              <p class="p-sub">"Took their monthly Solar Panel AMC for our society's 40kW rooftop plant. They arrive early morning before panels heat up and never use harsh chemicals."</p>
+              <div class="review-author">
+                <strong>Prashant Gokhale</strong>
+                <span>Chairman &bull; Society Solar AMC</span>
+              </div>
+            </article>
+
+            <article class="p-card">
+              <span class="p-tier">&#9733;&#9733;&#9733;&#9733;&#9733; &bull; VIMAN NAGAR, PUNE</span>
+              <p class="p-sub">"Best swimming pool cleaning service! They vacuumed the floor, scrubbed tile algae, and balanced the water—our society pool is crystal clear again."</p>
+              <div class="review-author">
+                <strong>Meera Nair</strong>
+                <span>Clubhouse Manager &bull; Swimming Pool</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="pricing-grid review-slide">
+            <article class="p-card">
+              <span class="p-tier">&#9733;&#9733;&#9733;&#9733;&#9733; &bull; KHARADI, PUNE</span>
+              <p class="p-sub">"We use Pravaah Care for both our bungalow's swimming pool and underground sump. Always on time, uniformed staff, and very reasonable rates."</p>
+              <div class="review-author">
+                <strong>Sandeep Agarwal</strong>
+                <span>Bungalow Owner &bull; Pool &amp; Sump</span>
+              </div>
+            </article>
+
+            <article class="p-card p-card-popular">
+              <div class="p-badge">VERIFIED COMMERCIAL</div>
+              <span class="p-tier">&#9733;&#9733;&#9733;&#9733;&#9733; &bull; AUNDH, PUNE</span>
+              <p class="p-sub">"They cleaned our clinic's 15,000L overhead &amp; underground tanks on a Sunday with zero disruption and provided a proper hygiene report."</p>
+              <div class="review-author">
+                <strong>Dr. Anjali Bhosale</strong>
+                <span>Clinic Director &bull; Commercial Tank</span>
+              </div>
+            </article>
+
+            <article class="p-card">
+              <span class="p-tier">&#9733;&#9733;&#9733;&#9733;&#9733; &bull; RAVET, PUNE</span>
+              <p class="p-sub">"Booked via WhatsApp and got same-day service. Clean, fast, and transparent—I've recommended them to our entire apartment wing."</p>
+              <div class="review-author">
+                <strong>Nikhil Shinde</strong>
+                <span>Resident &bull; Overhead Tank</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="review-dots" id="reviewDots">
+            <button type="button" class="dot active" aria-label="Reviews 1"></button>
+            <button type="button" class="dot" aria-label="Reviews 2"></button>
+            <button type="button" class="dot" aria-label="Reviews 3"></button>
+          </div>
         </div>
       </div>
     </section>
@@ -307,6 +387,9 @@
           <div class="flyer-card">
             <img src="assets/before-after-sump.jpg" alt="Before and After Underground Sump Cleaning Transformation by Pravaah Care" />
           </div>
+          <div class="flyer-card">
+            <img src="assets/solar-cleaning-hq.jpg" alt="Rooftop Solar Panel Cleaning in Pune by Pravaah Care" />
+          </div>
         </div>
         <div>
           <span class="section-tag">Real Results</span>
@@ -316,8 +399,8 @@
             Our 6-stage mechanized process restores your tank walls and floor to spotless, hygienic condition.
           </p>
           <ul class="card-list">
-            <li><strong>Before:</strong> Muddy sediment, algae buildup, foul odor, and contaminated water.</li>
-            <li><strong>After:</strong> Crystal-clear surfaces, zero sludge, food-grade sanitization, and UV-C protection.</li>
+            <li><strong>Before:</strong> Muddy sediment, algae buildup, foul odor, and dusty solar panels.</li>
+            <li><strong>After:</strong> Crystal-clear tank surfaces, UV-C sanitization, and sparkling solar glass for peak output.</li>
           </ul>
           <a href="#book" class="btn btn-whatsapp">Book Your Cleaning Slot</a>
         </div>
@@ -363,6 +446,74 @@
             <div class="step-num">06</div>
             <h3>UV Radiation</h3>
             <p>Final UV-C radiation treatment neutralizes remaining microorganisms for pure, safe water.</p>
+          </div>
+        </div>
+
+        <div class="section-header" style="margin-top: 56px;">
+          <span class="section-tag">SOLAR CARE &bull; PUNE STANDARD</span>
+          <h2>Solar Panel 6-Stage Standard Cleaning Process</h2>
+          <p>Industry-standard zero-scratch cleaning using low-TDS water to prevent hotspots and boost generation by 15&ndash;25%.</p>
+        </div>
+
+        <div class="process-grid">
+          <div class="process-step">
+            <div class="step-num">01</div>
+            <h3>Safety &amp; System Inspection</h3>
+            <p>Pre-clean check for cracked glass, loose MC4 connectors, junction boxes, and safe DC/AC isolation.</p>
+          </div>
+          <div class="process-step">
+            <div class="step-num">02</div>
+            <h3>Dry Dust &amp; Debris Removal</h3>
+            <p>Soft microfiber dusting during cool morning/evening hours to prevent thermal shock on hot panels.</p>
+          </div>
+          <div class="process-step">
+            <div class="step-num">03</div>
+            <h3>Low-TDS Water Pre-Rinse</h3>
+            <p>Spraying de-mineralized / low-TDS water (&lt;50 ppm) to soften Pune dust, pollen, and bird droppings.</p>
+          </div>
+          <div class="process-step">
+            <div class="step-num">04</div>
+            <h3>Soft-Bristle Brush Wash</h3>
+            <p>Non-abrasive nylon/telescopic brush with eco-friendly solar solution removes stubborn grime without scratching.</p>
+          </div>
+          <div class="process-step">
+            <div class="step-num">05</div>
+            <h3>Pure Water Final Rinse</h3>
+            <p>Thorough rinse with purified water so no hard-water calcium or white mineral spots remain.</p>
+          </div>
+          <div class="process-step">
+            <div class="step-num">06</div>
+            <h3>Squeegee &amp; Output Check</h3>
+            <p>Streak-free rubber squeegee finish, hotspot/shading check, and post-clean inverter kWh verification.</p>
+          </div>
+        </div>
+
+        <div class="solar-amc-box">
+          <img src="assets/solar-cleaning-hq.jpg" alt="Solar Panel Cleaning Service in Pune" class="solar-amc-thumb" />
+          <div class="solar-amc-text">
+            <span class="offer-tag">SOLAR AMC SPECIAL</span>
+            <strong>Solar Panel AMC &amp; Best Practices (Pune)</strong>
+            <p>We clean strictly during cool morning/evening hours, never use harsh detergents or high-pressure jets on glass, and offer <strong>Bi-Weekly, Monthly &amp; Quarterly Solar AMC</strong> plans for homes &amp; societies.</p>
+          </div>
+          <a href="#book" class="btn btn-whatsapp">Book Solar AMC</a>
+        </div>
+
+        <div class="areas-grid" style="margin-top: 24px;">
+          <div class="area-box">
+            <h3>Why &amp; How Often to Clean Solar Panels</h3>
+            <ul class="card-list">
+              <li><strong>5&ndash;25% Power Loss:</strong> Dust, pollen &amp; soot (soiling) block sunlight and cut daily kWh output.</li>
+              <li><strong>Hotspot Prevention:</strong> Bird droppings on a few cells can drag down an entire string.</li>
+              <li><strong>Pune Frequency:</strong> Clean every <strong>2&ndash;4 weeks</strong> in dry/dusty areas, plus a post-monsoon wash.</li>
+            </ul>
+          </div>
+          <div class="area-box">
+            <h3>Professional AMC vs. DIY &mdash; What NOT to Do</h3>
+            <ul class="card-list">
+              <li><strong>No High-Pressure Jets:</strong> Can damage panel seals, anti-reflective coating &amp; wiring.</li>
+              <li><strong>No Midday Washing:</strong> Cold water on hot glass causes thermal shock &amp; micro-cracks.</li>
+              <li><strong>Warranty Records:</strong> Pravaah Care AMC includes scheduled visits &amp; service logs for warranty claims.</li>
+            </ul>
           </div>
         </div>
       </div>
@@ -581,7 +732,7 @@
         <div class="footer-col">
           <div class="footer-brand-title">Pravaah <span class="gold">Care</span></div>
           <p class="footer-desc">
-            Safe Water, Healthy Home. Certified 6-stage mechanized water tank cleaning for homes, housing societies, and commercial buildings across Pune &amp; Pimpri-Chinchwad.
+            Safe Water, Healthy Home. Certified water tank, solar panel, and swimming pool cleaning for homes, housing societies, and commercial buildings across Pune &amp; Pimpri-Chinchwad.
           </p>
           <div class="social-links">
             <a href="https://wa.me/917276003674" target="_blank" rel="noopener" aria-label="WhatsApp">WA</a>
@@ -604,10 +755,11 @@
         <div class="footer-col">
           <h4>Support</h4>
           <ul>
+            <li><a href="#services">Solar Panel Cleaning</a></li>
+            <li><a href="#services">Swimming Pool Cleaning</a></li>
             <li><a href="#society-offer">Society AMC Offer</a></li>
             <li><a href="#book">Book Cleaning</a></li>
             <li><a href="#faq">FAQ</a></li>
-            <li><a href="tel:+917276003674">Emergency Support</a></li>
           </ul>
         </div>
 
@@ -634,6 +786,6 @@
     <a href="https://wa.me/917276003674?text=Hi%20Pravaah%20Care%2C%20I%20need%20water%20tank%20cleaning%20in%20Pune." target="_blank" rel="noopener" class="float-btn float-wa" aria-label="WhatsApp Pravaah Care">WhatsApp</a>
   </div>
 
-  <script src="script.js?v=5"></script>
+  <script src="script.js?v=6"></script>
 </body>
 </html>

@@ -185,6 +185,20 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  // Auto-Sliding Customer Reviews Carousel
+  const reviewSlides = document.querySelectorAll('#reviewsCarousel .review-slide');
+  const reviewDots = document.querySelectorAll('#reviewDots .dot');
+  if (reviewSlides.length && reviewDots.length) {
+    let currentReview = 0;
+    const showReview = (idx) => {
+      reviewSlides.forEach((s, i) => s.classList.toggle('active', i === idx));
+      reviewDots.forEach((d, i) => d.classList.toggle('active', i === idx));
+      currentReview = idx;
+    };
+    reviewDots.forEach((dot, idx) => dot.addEventListener('click', () => showReview(idx)));
+    setInterval(() => showReview((currentReview + 1) % reviewSlides.length), 4500);
+  }
+
   // Click-to-Zoom Lightbox for Service Flyers
   document.querySelectorAll('.service-flyer-card img').forEach((img) => {
     img.addEventListener('click', () => {

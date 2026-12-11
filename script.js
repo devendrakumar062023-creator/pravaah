@@ -11,6 +11,20 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  // Hero 3-Image Auto Slider
+  const slides = document.querySelectorAll('#heroSlider .hero-slide');
+  const dots = document.querySelectorAll('#sliderDots .dot');
+  if (slides.length && dots.length) {
+    let currentSlide = 0;
+    const showSlide = (idx) => {
+      slides.forEach((s, i) => s.classList.toggle('active', i === idx));
+      dots.forEach((d, i) => d.classList.toggle('active', i === idx));
+      currentSlide = idx;
+    };
+    dots.forEach((dot, idx) => dot.addEventListener('click', () => showSlide(idx)));
+    setInterval(() => showSlide((currentSlide + 1) % slides.length), 4000);
+  }
+
   // FAQ Accordion
   document.querySelectorAll('.faq-q').forEach((btn) => {
     btn.addEventListener('click', () => {
@@ -170,6 +184,17 @@ document.addEventListener('DOMContentLoaded', () => {
       window.open(`https://wa.me/917276003674?text=${encodeURIComponent(formattedMessage)}`, '_blank', 'noopener');
     });
   }
+
+  // Click-to-Zoom Lightbox for Service Flyers
+  document.querySelectorAll('.service-flyer-card img').forEach((img) => {
+    img.addEventListener('click', () => {
+      const overlay = document.createElement('div');
+      overlay.className = 'img-lightbox';
+      overlay.innerHTML = `<img src="${img.src}" alt="${img.alt}" />`;
+      overlay.addEventListener('click', () => overlay.remove());
+      document.body.appendChild(overlay);
+    });
+  });
 
   // Scroll Reveal Animations
   const revealTargets = document.querySelectorAll('.card, .process-step, .area-box, .faq-item, .booking-split-card');
